@@ -1,0 +1,66 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{xcolor}
+
+\geometry{hmargin=2.5cm,vmargin=2.5cm}
+
+\title{\textbf{Rapport sur l'Application GéoLens IA}}
+\author{GéoLens Team}
+\date{\today}
+
+\begin{document}
+	
+	\maketitle
+	
+	\tableofcontents
+	\newpage
+	
+	\section{Introduction aux Roches en Géologie}
+	
+	En géologie, une roche est un matériau solide constitutif de l'écorce terrestre. Elle est formée d'un assemblage de minéraux, de verre ou de fossiles. Les roches sont classées en trois grandes catégories selon leur mode de formation :
+	
+	\begin{itemize}
+		\item \textbf{Les roches magmatiques (ou ignées)} : Elles résultent du refroidissement et de la solidification du magma (ex. : granite, basalte).
+		\item \textbf{Les roches sédimentaires} : Elles se forment à la surface de la Terre par l'accumulation et la compaction de sédiments ou par précipitation chimique (ex. : calcaire, grès).
+		\item \textbf{Les roches métamorphiques} : Elles proviennent de la transformation de roches préexistantes sous l'effet de la chaleur et de la pression (ex. : marbre, shiste).
+	\end{itemize}
+	
+	\section{L'Importance de la Pétrologie}
+	
+	La connaissance et l'étude des roches (pétrologie) présentent de nombreux avantages cruciaux pour la société et la science :
+	
+	\begin{enumerate}
+		\item \textbf{Exploitation des Ressources} : Identifier les roches permet de localiser des minerais précieux, des métaux rares, des matériaux de construction et des sources d'énergie (pétrole, charbon, uranium).
+		\item \textbf{Construction et Génie Civil} : Comprendre les propriétés mécaniques des roches est indispensable pour la stabilité des fondations, des tunnels et des barrages.
+		\item \textbf{Prévention des Risques} : L'étude des formations géologiques aide à prédire les glissements de terrain, les éruptions volcaniques et à comprendre la sismicité d'une région.
+	\end{enumerate}
+	
+	\section{Présentation de GéoLens IA}
+	
+	\subsection{Objectif}
+	GéoLens IA est une application web moderne conçue pour assister les géologues dans l'identification des roches.L'application analyse une photo et fournit une description pétrologique détaillée via l'IA.
+	
+	\subsection{Architecture Technique}
+	L'application repose sur une architecture client-serveur robuste :
+	\begin{itemize}
+		\item \textbf{Frontend} : Développé en HTML, CSS et JavaScript. Il offre une interface utilisateur intuitive, responsive et esthétique permettant le glisser-déposer d'images.
+		\item \textbf{Backend} : Construit avec \textbf{FastAPI} (Python), assurant des performances élevées et une gestion asynchrone des requêtes.
+		\item \textbf{Intelligence Artificielle} : Intégration du modèle \textbf{Google Gemini 2.5 Flash}.
+	\end{itemize}
+	
+	\section{Interface Utilisateur}
+	 Ci-dessous, une capture d'écran du site.
+	
+	\begin{figure}[h!]
+		\centering
+		\includegraphics[width=0.9\textwidth]{frontend/capture_site.png}
+		\caption{Interface de GéoLens IA - Analyse de Roche}
+		\label{fig:interface}
+	\end{figure}
+	
+\end{document}

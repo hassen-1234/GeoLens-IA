@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GéoLens IA - Analyse de Roches</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="overlay"></div>
+    <main class="app-container">
+        <header>
+            <h1>GéoLens <span>IA</span></h1>
+            <p>Identifiez et analysez vos échantillons géologiques</p>
+        </header>
+
+        <section class="glass-card">
+            <div class="input-panel">
+                <div class="upload-area" id="dropArea">
+                    <div class="preview-container" id="previewContainer">
+                        <div class="upload-placeholder">
+                            <span class="icon">📸</span>
+                            <p>Cliquez ou glissez une image ici</p>
+                        </div>
+                        <img id="imagePreview" src="" alt="Aperçu" style="display: none;">
+                    </div>
+                    <input type="file" id="imageInput" accept="image/*" hidden>
+                    <button class="select-btn" onclick="document.getElementById('imageInput').click()">Sélectionner une
+                        image</button>
+                    <button class="analyze-btn" id="analyzeBtn" onclick="analyzeImage()" disabled>Analyser</button>
+                </div>
+            </div>
+
+            <div class="result-panel">
+                <div class="panel-header">
+                    <h2>📊 Résultats</h2>
+                </div>
+                <div id="result" class="result-content">
+                    <div class="empty-state">
+                        <p>Attente d'une image...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

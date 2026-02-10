@@ -1,0 +1,106 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usecolortheme{beaver}
+
+% Configuration de la langue et des caractères
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+
+% Afficher le numéro de page / total de pages en bas à droite
+\setbeamertemplate{footline}[frame number]
+
+\title{GéoLens IA}
+\subtitle{Identification de Roches par Intelligence Artificielle}
+\author{
+	Zayed Mohamed \\
+	C26002 Abdellah Yaccoub \\
+	Mohamed Brahim \\
+	C21429 El hassen Cheikh Sidi Ahmed
+}
+\institute{Projet IA - Géologie}
+\date{\today}
+
+\begin{document}
+	
+	% Page de titre (Page 1)
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	% Sommaire (Page 2)
+	\begin{frame}{Plan de la Présentation}
+		\begin{columns}[t]
+			\begin{column}{0.5\textwidth}
+				\tableofcontents[sections={1-2}]
+			\end{column}
+			\begin{column}{0.5\textwidth}
+				\tableofcontents[sections={3-5}]
+			\end{column}
+		\end{columns}
+	\end{frame}
+	
+	% Section 1
+	\section{Les Roches en Géologie}
+	\begin{frame}{Les Roches en Géologie}
+		\begin{block}{Définition}
+			Une roche est un matériau solide constitutif de l'écorce terrestre, formé d'un assemblage de minéraux.
+		\end{block}
+		
+		\vspace{0.3cm}
+		\textbf{Les 3 familles principales :}
+		\begin{itemize}
+			\item \textbf{Magmatiques} (Granite, Basalte) : Solidification du magma.
+			\item \textbf{Sédimentaires} (Calcaire, Grès) : Accumulation et compaction de sédiments.
+			\item \textbf{Métamorphiques} (Marbre, Schiste) : Transformation sous haute température/pression.
+		\end{itemize}
+	\end{frame}
+	
+	% Section 2
+	\section{Importance de la Pétrologie}
+	\begin{frame}{Objectifs de l'Étude des Roches}
+		L'étude des roches est essentiel pour :
+		\begin{itemize}
+			\item \textbf{Ressources} : Localisation de minerais et sources d'énergie.
+			\item \textbf{Génie Civil} : Sécurité des infrastructures (tunnels, barrages).
+			\item \textbf{Risques Naturels} : Prévention des séismes et éruptions.
+			\item \textbf{Savoir Scientifique} : Comprendre l'évolution de la Terre.
+		\end{itemize}
+	\end{frame}
+	
+	% Section 3
+	\section{Solution GéoLens IA}
+	\begin{frame}{Le Projet GéoLens IA}
+		\textbf{Concept :} \\
+		Identifier une roche à partir d'une simple photo.
+		
+		\vspace{0.4cm}
+		\textbf{Composants Techniques :}
+		\begin{itemize}
+			\item \textbf{Frontend} : Design moderne  (HTML/CSS/JS).
+			\item \textbf{Backend} : Serveur rapide avec \textbf{FastAPI}.
+			\item \textbf{Moteur IA} : Modèle de vision \textbf{Google Gemini}.
+		\end{itemize}
+	\end{frame}
+	
+	% Section 4
+	\section{Interface Utilisateur}
+	\begin{frame}{Aperçu du Site}
+		\begin{center}
+			\includegraphics[width=0.85\textwidth]{frontend/capture_site.png}
+			\\ \small{\textit{Interface utilisateur de GéoLens IA}}
+		\end{center}
+	\end{frame}
+	
+	% Section 5
+	\section{Conclusion}
+	\begin{frame}{Conclusion}
+		\begin{center}
+			\Large \textbf{GéoLens IA} \\
+			\vspace{0.4cm}
+			\large Analyse géologique simplifiée par l'IA.
+		\end{center}
+	\end{frame}
+	
+\end{document}
